@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://guru-scents-shop.vercel.app/sitemap.xml
